@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Hairline&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#bg-video {
+  display: none;
+}
+
+#bg-video-small {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -2;
+}
+
+#entry {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+#enter-link {
+  font-family: "Bungee Hairline", sans-serif;
+  font-weight: 700;
+  font-size: 1.75em;
+  color: #D4FFFC;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#enter-link:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+header,
+main,
+.line-two,
+footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+main {
+  flex: 1;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.line-two {
+  gap: 0.75rem;
+}
+
+h1,
+p,
+h2 {
+  font-family: "Bungee Hairline", sans-serif;
+  font-weight: 700;
+  color: #D4FFFC;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+p {
+  font-size: 1.35em;
+}
+
+h2 {
+  font-size: 1.1em;
+}
+
+a:link, a:visited {
+  color: white;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #D4FFFC;
+  text-decoration: none;
+}
+
+a:active {
+  color: #D4FFFC;
+  text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin: auto 0;
+  padding: 1rem 0;
+}
+
+.floating-image {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  opacity: 0.85;
+}
+
+#soundcloud {
+  position: fixed;
+  top: 360px;
+  left: 165px;
+  width: 40px;
+  height: 40px;
+  opacity: 0.7;  
+  filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(115%);
+}
+
+#instagram {
+  position: fixed;
+  top: 380px;
+  left: 26px;
+  width: 45px;
+  height: 45px;
+  opacity: 0.7;  
+  filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(145%);
+}
+
+#youtube {
+  position: fixed;
+  top: 440px;
+  left: 178px;
+  opacity: 0.7;  
+  width: 45px;
+  height: 33px;
+  filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(165%);
+}
+
+#beatstars {
+  position: fixed;
+  top: 500px;
+  left: 10px;
+  width: 50px;
+  height: 50px;
+  opacity: 0.7;  
+  filter: invert(100%) sepia(100%) hue-rotate(145deg) saturate(150%) brightness(145%);
+}
+
+#tiktok {
+  mix-blend-mode: screen;
+  position: fixed;
+  top: 375px;
+  left: 83px;
+  width: 45px;
+  height: 45px;
+  opacity: 0.8;  
+  filter: sepia(100%) hue-rotate(145deg) saturate(150%) brightness(155%);
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+@media (min-width: 30em) {
+  h1 {
+    font-size: 3.5em;
+  }
+
+  p {
+    font-size: 1.6em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+}
+
+@media (min-width: 48em) {
+  #bg-video-small {
+    display: none;
+  }
+
+  #bg-video {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -2;
+  }
+
+  #enter-link {
+    font-size: 3em;
+  }
+
+  body {
+    padding: 2rem;
+  }
+
+  main {
+    margin-top: 0;
+  }
+
+  h1 {
+    font-size: 6em;
+  }
+
+  p {
+    font-size: 2.5em;
+  }
+
+  h2 {
+    font-size: 2.0em;
+  }
+
+  .line-two {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5em;
+  }
+
+  footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding-top: 0;
+  }
+
+  #soundcloud {
+    position: fixed;
+    top: 655px;
+    left: 630px;
+    width: 100px;
+    height: 100px;
+    opacity: 0.7;
+  }
+
+  #instagram {
+    position: fixed;
+    top: 415px;
+    left: 205px;
+    width: 110px;
+    height: 110px;
+    opacity: 0.7;
+  }
+
+  #youtube {
+    position: fixed;
+    top: 695px;
+    left: 410px;
+    width: 100px;
+    height: 70px;
+    opacity: 0.7;
+  }
+
+  #beatstars {
+    position: fixed;
+    top: 545px;
+    left: 730px;
+    width: 75px;
+    height: 75px;
+    opacity: 0.8;
+  }
+
+  #tiktok {
+    position: fixed;
+    top: 455px;
+    left: 1032px;
+    width: 100px;
+    height: 100px;
+    opacity: 0.7;
+  }
+}
